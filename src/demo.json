@@ -1,0 +1,1618 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:65a038b0-8ceb-58de-989c-824e82088d9b",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "aitrace",
+          "version": "v0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "awslabs/aidlc-workflows",
+      "version": "a7a6aa8369ccb77dabd5b28aea9840c75effeee1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/awslabs/aidlc-workflows.git",
+          "comment": "origin",
+          "type": "vcs"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "file:harness/claude/.mcp.json",
+      "mime-type": "application/json",
+      "type": "file",
+      "name": "harness/claude/.mcp.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5314da95387e5e6235d93bd8a9f314cba261b145da1edce01c90d96143fb95c8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "file"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:https://mcp.context7.com/mcp\",\"symbol\":\"context7\",\"lines\":[3],\"transport\":\"http\",\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-iac-mcp-server\",\"symbol\":\"aws-iac\",\"lines\":[23],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-iac-mcp-server@latest\"],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-pricing-mcp-server\",\"symbol\":\"aws-pricing\",\"lines\":[19],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-pricing-mcp-server@latest\"],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-serverless-mcp-server\",\"symbol\":\"aws-serverless\",\"lines\":[27],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-serverless-mcp-server@latest\"],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/mcp-proxy-for-aws\",\"symbol\":\"aws-mcp\",\"lines\":[10],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"mcp-proxy-for-aws@latest\",\"https://aws-mcp.us-east-1.api.aws/mcp\",\"--metadata\",\"AWS_REGION=us-east-1\"],\"enabled\":true}"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/claude/.mcp.json"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "file:harness/kiro/settings/mcp.json",
+      "mime-type": "application/json",
+      "type": "file",
+      "name": "harness/kiro/settings/mcp.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ea41a9f4b79f24eee9c02d2bd4ef9530b48adc62b9454c7676165baaee803488"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "generic"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "file"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:https://mcp.context7.com/mcp\",\"symbol\":\"context7\",\"lines\":[3],\"transport\":\"http\",\"enabled\":false}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-iac-mcp-server\",\"symbol\":\"aws-iac\",\"lines\":[23],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-iac-mcp-server@latest\"],\"enabled\":false}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-pricing-mcp-server\",\"symbol\":\"aws-pricing\",\"lines\":[18],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-pricing-mcp-server@latest\"],\"enabled\":false}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/awslabs.aws-serverless-mcp-server\",\"symbol\":\"aws-serverless\",\"lines\":[28],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"awslabs.aws-serverless-mcp-server@latest\"],\"enabled\":false}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"mcp:pkg:pypi/mcp-proxy-for-aws\",\"symbol\":\"aws-mcp\",\"lines\":[8],\"transport\":\"stdio\",\"command\":\"uvx\",\"args\":[\"mcp-proxy-for-aws@latest\",\"https://aws-mcp.us-east-1.api.aws/mcp\",\"--metadata\",\"AWS_REGION=us-east-1\"],\"enabled\":false}"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/kiro/settings/mcp.json"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "file:tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+      "mime-type": "application/json",
+      "type": "file",
+      "name": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fc0cb77801f444febeb93f5219b6fb9030bdebb66be70cee1fb7c56775d26cc1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "file"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/AskUserQuestion@511ce1870b39\",\"symbol\":\"PostToolUse/AskUserQuestion\",\"lines\":[136],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/Bash@3d42f3539718\",\"symbol\":\"PostToolUse/Bash\",\"lines\":[145],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/TaskUpdate@851733f15e05\",\"symbol\":\"PostToolUse/TaskUpdate\",\"lines\":[127],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/Write|Edit@0249d0dc8405\",\"symbol\":\"PostToolUse/Write|Edit\",\"lines\":[114],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse@9194da06adae\",\"symbol\":\"PostToolUse\",\"lines\":[154],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreCompact@ff4287fc8996\",\"symbol\":\"PreCompact\",\"lines\":[165],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash@583ace5b1dc0\",\"symbol\":\"PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash\",\"lines\":[53],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreToolUse/Task@65255fe41cc5\",\"symbol\":\"PreToolUse/Task\",\"lines\":[70],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreToolUse/Task|Agent@582aec51d680\",\"symbol\":\"PreToolUse/Task|Agent\",\"lines\":[44],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreToolUse@fe1b83c22738\",\"symbol\":\"PreToolUse\",\"lines\":[35],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SessionEnd@f1867827fd53\",\"symbol\":\"SessionEnd\",\"lines\":[103],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SessionStart@d919d8df1365\",\"symbol\":\"SessionStart\",\"lines\":[92],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:Stop@b414af7fd04d\",\"symbol\":\"Stop\",\"lines\":[187],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SubagentStop@899d5def137b\",\"symbol\":\"SubagentStop\",\"lines\":[176],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:UserPromptSubmit@783076e1161c\",\"symbol\":\"UserPromptSubmit\",\"lines\":[81],\"enabled\":true}"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "file:tests/fixtures/copy-era/claude/.claude/settings.json",
+      "mime-type": "application/json",
+      "type": "file",
+      "name": "tests/fixtures/copy-era/claude/.claude/settings.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "11bedff7d2603b097612ea6a382cad0a373282464df43bd859cfd46912ed9d6c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "file"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/AskUserQuestion@cd5b20152c91\",\"symbol\":\"PostToolUse/AskUserQuestion\",\"lines\":[90],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/Bash@ae15d1f3b914\",\"symbol\":\"PostToolUse/Bash\",\"lines\":[99],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/TaskUpdate@20527f7c5fda\",\"symbol\":\"PostToolUse/TaskUpdate\",\"lines\":[81],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PostToolUse/Write|Edit@7fe52a282355\",\"symbol\":\"PostToolUse/Write|Edit\",\"lines\":[68],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:PreCompact@ff4287fc8996\",\"symbol\":\"PreCompact\",\"lines\":[110],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SessionEnd@f1867827fd53\",\"symbol\":\"SessionEnd\",\"lines\":[57],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SessionStart@d919d8df1365\",\"symbol\":\"SessionStart\",\"lines\":[46],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:Stop@a97b914ca91e\",\"symbol\":\"Stop\",\"lines\":[132],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:SubagentStop@899d5def137b\",\"symbol\":\"SubagentStop\",\"lines\":[121],\"enabled\":true}"
+        },
+        {
+          "name": "aitrace:config",
+          "value": "{\"ref\":\"hook:UserPromptSubmit@a9a88fcebd35\",\"symbol\":\"UserPromptSubmit\",\"lines\":[35],\"enabled\":true}"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "hook:PostToolUse/AskUserQuestion@511ce1870b39",
+      "type": "data",
+      "name": "PostToolUse/AskUserQuestion",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "511ce1870b392b5f5dcba15363a845b46e5bf64d929bac8e700a491acac6306f"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-record-human-turn.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "AskUserQuestion"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 136,
+            "symbol": "PostToolUse/AskUserQuestion"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/AskUserQuestion"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/AskUserQuestion@cd5b20152c91",
+      "type": "data",
+      "name": "PostToolUse/AskUserQuestion",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "cd5b20152c91fb3b994aa2657386f27d46bc3157bffc432b5a2d17c037c5d3fc"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-mint-presence.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "AskUserQuestion"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 90,
+            "symbol": "PostToolUse/AskUserQuestion"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/AskUserQuestion"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/Bash@3d42f3539718",
+      "type": "data",
+      "name": "PostToolUse/Bash",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "3d42f353971835abb15c644499d264cebf9cde02a96b7452b0da751be71268af"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-rebuild-stage-graph.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Bash"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 145,
+            "symbol": "PostToolUse/Bash"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/Bash"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/Bash@ae15d1f3b914",
+      "type": "data",
+      "name": "PostToolUse/Bash",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "ae15d1f3b914f5b8cca92afa77abaa98d4ede7f30215cfdd573f7b3198967cac"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-runtime-compile.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Bash"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 99,
+            "symbol": "PostToolUse/Bash"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/Bash"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/TaskUpdate@20527f7c5fda",
+      "type": "data",
+      "name": "PostToolUse/TaskUpdate",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "20527f7c5fdaa205351321574f69b2bcd5ab40d901bc8101ffa6b01b5c5ea7e0"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-sync-statusline.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "TaskUpdate"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 81,
+            "symbol": "PostToolUse/TaskUpdate"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/TaskUpdate"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/TaskUpdate@851733f15e05",
+      "type": "data",
+      "name": "PostToolUse/TaskUpdate",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "851733f15e051840469ad7b89fc0812ee408924a1f59900aca27d24576a99cbf"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-sync-workflow-state.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "TaskUpdate"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 127,
+            "symbol": "PostToolUse/TaskUpdate"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/TaskUpdate"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/Write|Edit@0249d0dc8405",
+      "type": "data",
+      "name": "PostToolUse/Write|Edit",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "0249d0dc8405cdba869c5e0a89e667cc6ac06c1d19fd72f3ec2fa06d028be939"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-write-audit-log.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:action:1:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-run-sensors.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:1:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Write|Edit"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 114,
+            "symbol": "PostToolUse/Write|Edit"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/Write|Edit"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse/Write|Edit@7fe52a282355",
+      "type": "data",
+      "name": "PostToolUse/Write|Edit",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "7fe52a28235570bac9317e95f527520bf17019ec21375e3f23f93b355a24ab75"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-audit-logger.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:action:1:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-sensor-fire.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:1:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Write|Edit"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 68,
+            "symbol": "PostToolUse/Write|Edit"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse/Write|Edit"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PostToolUse@9194da06adae",
+      "type": "data",
+      "name": "PostToolUse",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "9194da06adaec1f1dd995af6c8b2312cdfa14f8637ff5d212e27fe436d2550a6"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-fold-usage.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PostToolUse"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 154,
+            "symbol": "PostToolUse"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PostToolUse"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PreCompact@ff4287fc8996",
+      "type": "data",
+      "name": "PreCompact",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "ff4287fc8996353a060d980117c34f71a59e07d157f1f82e9bb3b4f0eb1dd4a9"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-validate-state.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PreCompact"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 165,
+            "symbol": "PreCompact"
+          },
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 110,
+            "symbol": "PreCompact"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PreCompact"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash@583ace5b1dc0",
+      "type": "data",
+      "name": "PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "583ace5b1dc0e05d8a1401a7f1906109e97fe7aa686d2ddaff9d4969b16012ec"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-state-transition-guard.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:action:1:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-reviewer-scope.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:1:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:action:2:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-review-freeze.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:2:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PreToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 53,
+            "symbol": "PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PreToolUse/Task@65255fe41cc5",
+      "type": "data",
+      "name": "PreToolUse/Task",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "65255fe41cc56d988d593f988311736e1916d827a08014504060fa6b5c8cf463"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-plan-approval-guard.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PreToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Task"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 70,
+            "symbol": "PreToolUse/Task"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PreToolUse/Task"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PreToolUse/Task|Agent@582aec51d680",
+      "type": "data",
+      "name": "PreToolUse/Task|Agent",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "582aec51d680f3cf305e05e94bf2ccdce5624a6dc398ee495e14e78b9b559ef0"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-deliver-stage-rules.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PreToolUse"
+        },
+        {
+          "name": "aitrace:hook:matcher",
+          "value": "Task|Agent"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 44,
+            "symbol": "PreToolUse/Task|Agent"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PreToolUse/Task|Agent"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:PreToolUse@fe1b83c22738",
+      "type": "data",
+      "name": "PreToolUse",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "fe1b83c22738c5dfd3df64f9fd75a1870ff2a8838aacd3b37b58f09cf9c8a697"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-fold-usage.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "PreToolUse"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 35,
+            "symbol": "PreToolUse"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "PreToolUse"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:SessionEnd@f1867827fd53",
+      "type": "data",
+      "name": "SessionEnd",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "f1867827fd535d8de5946a356cad5fac4bb774027aa5c6b4b9b7bf702bf2c246"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-session-end.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "SessionEnd"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 103,
+            "symbol": "SessionEnd"
+          },
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 57,
+            "symbol": "SessionEnd"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "SessionEnd"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:SessionStart@d919d8df1365",
+      "type": "data",
+      "name": "SessionStart",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "d919d8df1365b804d240372f6f3fca6c5c37fefe30848718af44723c32c64755"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-session-start.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "SessionStart"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 92,
+            "symbol": "SessionStart"
+          },
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 46,
+            "symbol": "SessionStart"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "SessionStart"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:Stop@a97b914ca91e",
+      "type": "data",
+      "name": "Stop",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "a97b914ca91ec2b35b100d685666a92dec4eaf017e0fd1b627e59325f80bfa0b"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-stop.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "Stop"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 132,
+            "symbol": "Stop"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "Stop"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:Stop@b414af7fd04d",
+      "type": "data",
+      "name": "Stop",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "b414af7fd04d02cfe6373540210bf1b10169049edfbb58bf1b501f944611117e"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-continue-workflow.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "Stop"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 187,
+            "symbol": "Stop"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "Stop"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:SubagentStop@899d5def137b",
+      "type": "data",
+      "name": "SubagentStop",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "899d5def137ba106d452ac256c991e45804b393d79e8997ad52b8acfe74332de"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-log-subagent.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "SubagentStop"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 176,
+            "symbol": "SubagentStop"
+          },
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 121,
+            "symbol": "SubagentStop"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "SubagentStop"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:UserPromptSubmit@783076e1161c",
+      "type": "data",
+      "name": "UserPromptSubmit",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "783076e1161c3690a1a8596231152a52aa9f6a11e2c5bca13b412cfe783ba7a5"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-record-human-turn.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "UserPromptSubmit"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+            "line": 81,
+            "symbol": "UserPromptSubmit"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "UserPromptSubmit"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hook:UserPromptSubmit@a9a88fcebd35",
+      "type": "data",
+      "name": "UserPromptSubmit",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "hook"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "a9a88fcebd35e8202edbc45ab96d9eed2cb6679ebb93fbdd10172cebe36b7ebb"
+        },
+        {
+          "name": "aitrace:hook:action:0:command",
+          "value": "bun \"$CLAUDE_PROJECT_DIR/.claude/hooks/aidlc-mint-presence.ts\""
+        },
+        {
+          "name": "aitrace:hook:action:0:type",
+          "value": "command"
+        },
+        {
+          "name": "aitrace:hook:event",
+          "value": "UserPromptSubmit"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/settings.json",
+            "line": 35,
+            "symbol": "UserPromptSubmit"
+          }
+        ]
+      },
+      "data": [
+        {
+          "type": "configuration",
+          "name": "UserPromptSubmit"
+        }
+      ]
+    },
+    {
+      "bom-ref": "mcp:pkg:pypi/awslabs.aws-iac-mcp-server",
+      "type": "application",
+      "name": "aws-iac",
+      "purl": "pkg:pypi/awslabs.aws-iac-mcp-server",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/claude/.mcp.json",
+            "line": 23,
+            "symbol": "aws-iac"
+          },
+          {
+            "location": "harness/kiro/settings/mcp.json",
+            "line": 23,
+            "symbol": "aws-iac"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "mcp:pkg:pypi/awslabs.aws-pricing-mcp-server",
+      "type": "application",
+      "name": "aws-pricing",
+      "purl": "pkg:pypi/awslabs.aws-pricing-mcp-server",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/claude/.mcp.json",
+            "line": 19,
+            "symbol": "aws-pricing"
+          },
+          {
+            "location": "harness/kiro/settings/mcp.json",
+            "line": 18,
+            "symbol": "aws-pricing"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "mcp:pkg:pypi/awslabs.aws-serverless-mcp-server",
+      "type": "application",
+      "name": "aws-serverless",
+      "purl": "pkg:pypi/awslabs.aws-serverless-mcp-server",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/claude/.mcp.json",
+            "line": 27,
+            "symbol": "aws-serverless"
+          },
+          {
+            "location": "harness/kiro/settings/mcp.json",
+            "line": 28,
+            "symbol": "aws-serverless"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "mcp:pkg:pypi/mcp-proxy-for-aws",
+      "type": "application",
+      "name": "aws-mcp",
+      "purl": "pkg:pypi/mcp-proxy-for-aws",
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "harness/claude/.mcp.json",
+            "line": 10,
+            "symbol": "aws-mcp"
+          },
+          {
+            "location": "harness/kiro/settings/mcp.json",
+            "line": 8,
+            "symbol": "aws-mcp"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "rules:336cc4fbf19b",
+      "mime-type": "text/markdown",
+      "type": "file",
+      "name": "CLAUDE.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "rules"
+        },
+        {
+          "name": "aitrace:rules:activation",
+          "value": "claude:always"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "CLAUDE.md"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "rules:9d5c620c5019",
+      "mime-type": "text/markdown",
+      "type": "file",
+      "name": ".github/copilot-instructions.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d5c620c5019ad9cd4d8ca5b2cf70da357ac43b0cb3229eb11bcba9e93d7113b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "copilot"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "rules"
+        },
+        {
+          "name": "aitrace:rules:activation",
+          "value": "copilot:always"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": ".github/copilot-instructions.md"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "rules:d5ecb1a5824c",
+      "mime-type": "text/markdown",
+      "type": "file",
+      "name": "AGENTS.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d5ecb1a5824c58e9a8efddd1f353c808cb81c138b595c9eaf831357a219919bd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "generic"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "rules"
+        },
+        {
+          "name": "aitrace:rules:activation",
+          "value": "generic:always"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "AGENTS.md"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "skill:aidlc@a9f1eb752024",
+      "mime-type": "text/markdown",
+      "type": "file",
+      "name": "aidlc",
+      "description": "AI-DLC workflow orchestrator. Start, resume, or manage an AI-driven development lifecycle. Scopes are defined one file per scope under `.claude/scopes/`; run `bun .claude/tools/aidlc-utility.ts help` for the authoritative list and descriptions. Utilities: --status, --doctor, --stage, --phase, --scope, --depth, --test-strategy, --review, --version, --help, plus the intent and space verbs. Or describe what you want to build and the scope will be auto-detected.\n",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a9f1eb752024c03ea564a3e4f36e7607bc30f7de8aa417a45ecac75cedc7bb8c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "skill"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude-2.6.20/.claude/skills/aidlc/SKILL.md"
+          }
+        ]
+      }
+    },
+    {
+      "bom-ref": "subagent:aidlc-architect-agent@7a67c297a076",
+      "mime-type": "text/markdown",
+      "type": "file",
+      "name": "aidlc-architect-agent",
+      "description": "Solutions architect responsible for domain design, contract design, NFR patterns, and component decomposition. Leads Feasibility, Domain Design, Units Generation, Contract Design, Functional Design, NFR Requirements, and NFR Design stages, and serves as the dispatched final link of the Reverse Engineering pipeline.\n",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "692f1d5adb1a3d32b9f2a4c6efb6a3aca190c7d98f2a66d30261be31eff8d93f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aitrace:agent:client",
+          "value": "claude"
+        },
+        {
+          "name": "aitrace:component-kind",
+          "value": "subagent"
+        },
+        {
+          "name": "aitrace:fingerprint",
+          "value": "7a67c297a07651d57ba7c786c69f8786b13f8bb270e07167b1103fa0accaf989"
+        },
+        {
+          "name": "aitrace:subagent:disallowed-tool",
+          "value": "Task"
+        },
+        {
+          "name": "aitrace:subagent:model",
+          "value": "inherit"
+        },
+        {
+          "name": "aitrace:subagent:prompt-sha256",
+          "value": "01ffbffd1f5df1a7b4fc0ac727682d6c6057426ff04bb951e812c9db5df09dfc"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tests/fixtures/copy-era/claude/.claude/agents/aidlc-architect-agent.md"
+          }
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "bom-ref": "mcp:https://mcp.context7.com/mcp",
+      "name": "context7",
+      "endpoints": [
+        "https://mcp.context7.com/mcp"
+      ],
+      "x-trust-boundary": true,
+      "properties": [
+        {
+          "name": "aitrace:component-kind",
+          "value": "mcp-server"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "file:harness/claude/.mcp.json",
+      "dependsOn": [
+        "mcp:https://mcp.context7.com/mcp",
+        "mcp:pkg:pypi/awslabs.aws-iac-mcp-server",
+        "mcp:pkg:pypi/awslabs.aws-pricing-mcp-server",
+        "mcp:pkg:pypi/awslabs.aws-serverless-mcp-server",
+        "mcp:pkg:pypi/mcp-proxy-for-aws"
+      ]
+    },
+    {
+      "ref": "file:harness/kiro/settings/mcp.json",
+      "dependsOn": [
+        "mcp:https://mcp.context7.com/mcp",
+        "mcp:pkg:pypi/awslabs.aws-iac-mcp-server",
+        "mcp:pkg:pypi/awslabs.aws-pricing-mcp-server",
+        "mcp:pkg:pypi/awslabs.aws-serverless-mcp-server",
+        "mcp:pkg:pypi/mcp-proxy-for-aws"
+      ]
+    },
+    {
+      "ref": "file:tests/fixtures/copy-era/claude-2.6.18/.claude/settings.json",
+      "dependsOn": [
+        "hook:PostToolUse/AskUserQuestion@511ce1870b39",
+        "hook:PostToolUse/Bash@3d42f3539718",
+        "hook:PostToolUse/TaskUpdate@851733f15e05",
+        "hook:PostToolUse/Write|Edit@0249d0dc8405",
+        "hook:PostToolUse@9194da06adae",
+        "hook:PreCompact@ff4287fc8996",
+        "hook:PreToolUse/Read|NotebookRead|Edit|MultiEdit|Write|NotebookEdit|LS|Glob|Grep|Bash@583ace5b1dc0",
+        "hook:PreToolUse/Task@65255fe41cc5",
+        "hook:PreToolUse/Task|Agent@582aec51d680",
+        "hook:PreToolUse@fe1b83c22738",
+        "hook:SessionEnd@f1867827fd53",
+        "hook:SessionStart@d919d8df1365",
+        "hook:Stop@b414af7fd04d",
+        "hook:SubagentStop@899d5def137b",
+        "hook:UserPromptSubmit@783076e1161c"
+      ]
+    },
+    {
+      "ref": "file:tests/fixtures/copy-era/claude/.claude/settings.json",
+      "dependsOn": [
+        "hook:PostToolUse/AskUserQuestion@cd5b20152c91",
+        "hook:PostToolUse/Bash@ae15d1f3b914",
+        "hook:PostToolUse/TaskUpdate@20527f7c5fda",
+        "hook:PostToolUse/Write|Edit@7fe52a282355",
+        "hook:PreCompact@ff4287fc8996",
+        "hook:SessionEnd@f1867827fd53",
+        "hook:SessionStart@d919d8df1365",
+        "hook:Stop@a97b914ca91e",
+        "hook:SubagentStop@899d5def137b",
+        "hook:UserPromptSubmit@a9a88fcebd35"
+      ]
+    }
+  ]
+}
